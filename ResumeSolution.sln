@@ -1,0 +1,36 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ResumeApi", "ResumeApi\ResumeApi.csproj", "{2519B858-0DE1-4B4B-AAC6-652C6CF880F0}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "ResumeSpa", "ResumeSpa", "{DA0F4215-58EE-4B60-87B7-07817C19A1EA}"
+	ProjectSection(SolutionItems) = preProject
+		ResumeSpa\src\App.css = ResumeSpa\src\App.css
+		ResumeSpa\src\App.jsx = ResumeSpa\src\App.jsx
+		ResumeSpa\index.html = ResumeSpa\index.html
+		ResumeSpa\src\main.jsx = ResumeSpa\src\main.jsx
+		ResumeSpa\package.json = ResumeSpa\package.json
+		ResumeSpa\vite.config.js = ResumeSpa\vite.config.js
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{8EC462FD-D22E-90A8-E5CE-7E832BA40C5D}"
+	ProjectSection(SolutionItems) = preProject
+		README.md = README.md
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{2519B858-0DE1-4B4B-AAC6-652C6CF880F0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2519B858-0DE1-4B4B-AAC6-652C6CF880F0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2519B858-0DE1-4B4B-AAC6-652C6CF880F0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2519B858-0DE1-4B4B-AAC6-652C6CF880F0}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
